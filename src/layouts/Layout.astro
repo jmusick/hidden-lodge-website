@@ -40,7 +40,7 @@ const guildNavItems = [
 ];
 
 const toolsUtilityNavItems = [
-	...(isGuildMember ? [{ href: '/raiders/gear-summary', label: 'Gear Summary' }] : []),
+	...(isGuildMember && FEATURE_FLAGS.tools ? [{ href: '/raiders/gear-summary', label: 'Gear Summary' }] : []),
 	...(user && FEATURE_FLAGS.tools ? [{ href: '/professions', label: 'Professions' }] : []),
 	...(user && FEATURE_FLAGS.tools ? [{ href: '/loot-history', label: 'Loot History' }] : []),
 	...(isGuildMember && FEATURE_FLAGS.feedback ? [{ href: '/feedback', label: 'Feedback' }] : []),

@@ -5,7 +5,10 @@ export const FEATURE_FLAGS = {
   rosterTeams: false,
   raidSignups: false,
   attendance: false,
-  deathAnalysis: true,
+  // Off for the Nov 2026 season break, with the rest of the Tools menu. Also
+  // turns off Mechanics Analysis, Raid Comp, Parse Analysis, Log Matching and
+  // the Warcraft Logs analysis cron legs, which all depend on it.
+  deathAnalysis: false,
   // Reads Death Analysis's canonical reports, so it also needs deathAnalysis on.
   mechanicsAnalysis: true,
   // Reads Bench's scoring (src/lib/bench.ts), so it also needs deathAnalysis on.
@@ -15,8 +18,11 @@ export const FEATURE_FLAGS = {
   // deathAnalysis is on, regardless of this flag.
   parseAnalysis: true,
   applications: false,
-  feedback: true,
-  tools: true,
+  // Off for the Nov 2026 season break (Feedback lives in the Tools menu).
+  feedback: false,
+  // Off for the Nov 2026 season break: Gear Summary, Professions, Loot History,
+  // Trinkets, Upgrades.
+  tools: false,
   // Retired Nov 2026: built to troubleshoot Heroic Ula'tek, no longer needed.
   groupSizeAnalysis: false,
   sim: false,

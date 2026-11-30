@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import { Icon } from 'astro-icon/components';
 import { env } from 'cloudflare:workers';
 import { loadRosterWithCache } from '../lib/roster-cache';
+import { FEATURE_FLAGS } from '../lib/feature-flags';
 
 interface EnrichedMember {
   blizzardCharId: number;
@@ -166,7 +167,7 @@ const spotlights = [
 <Layout title="The Hidden Lodge | Roster" description="Full guild roster sourced live from the Blizzard API.">
   <section>
     <h1 class="title-row"><Icon name="lucide:users-round" class="title-icon" aria-hidden="true" />Roster</h1>
-    {Astro.locals.isGuildMember && (
+    {Astro.locals.isGuildMember && FEATURE_FLAGS.tools && (
       <a href="/raiders/gear-summary" class="gear-summary-link">
         <Icon name="lucide:swords" aria-hidden="true" />
         Gear Summary

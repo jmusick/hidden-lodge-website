@@ -7,6 +7,9 @@ import { classColor } from '../../lib/wow';
 import { classRaidData } from '../../lib/raid-teams';
 import { getAllRaidersGear, wowheadItemUrl, type RaiderGearSummaryItem } from '../../lib/raiders';
 import { getRaidLogActivity, RECENT_LOG_WINDOW_DAYS } from '../../lib/raid-log-activity';
+import { FEATURE_FLAGS } from '../../lib/feature-flags';
+
+if (!FEATURE_FLAGS.tools) return Astro.redirect('/');
 
 const FALLBACK_ICON = 'https://wow.zamimg.com/images/wow/icons/large/inv_misc_questionmark.jpg';
 const cspNonce = Astro.locals.cspNonce;
