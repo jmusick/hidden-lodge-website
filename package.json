@@ -41,9 +41,9 @@
     "db:seed:test-notes": "wrangler d1 execute hidden-lodge-db --local --file=db-seeds/seed_test_notes.sql"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.6",
+    "@astrojs/cloudflare": "^14.4.9",
     "@iconify-json/lucide": "^1.2.153",
-    "astro": "^7.4.8",
+    "astro": "^7.4.13",
     "astro-icon": "^1.2.0"
   },
   "devDependencies": {
