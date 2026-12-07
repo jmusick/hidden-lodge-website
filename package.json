@@ -42,14 +42,14 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.9",
-    "@iconify-json/lucide": "^1.2.153",
+    "@iconify-json/lucide": "^1.2.162",
     "astro": "^7.4.13",
     "astro-icon": "^1.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@cloudflare/workers-types": "^5.20261110.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^5.9.3",
     "wrangler": "^4.160.0"
   }
